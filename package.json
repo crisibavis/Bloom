@@ -1,0 +1,17 @@
+{
+  "name": "bloom-individual",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node build.mjs"},
+  "dependencies": {
+    "csv-parse": "7.0.3",
+    "fflate": "0.8.4",
+    "lucide-react": "1.88.0",
+    "parse5": "8.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {"esbuild": "0.28.2"}
+}
